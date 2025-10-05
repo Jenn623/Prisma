@@ -1,0 +1,43 @@
+/* ESTILOS BASE */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  /*overflow: hidden;*/
+  background-color: white;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.app-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #070210;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* CONTENEDOR DEL BUSCADOR */
+.search-container-wrapper {
+  /*position: absolute;*/
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2; /* Capa superior */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ESTILOS DEL PRISMA */
+.prism-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Capa inferior */
+}
